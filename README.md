@@ -1,1 +1,1 @@
-# pythontraining
+# pythontrainings
